@@ -1,4 +1,4 @@
-version: "1.0.0"
+version: "1.1.0"
 description: "Compact serial log or Unicode VT terminal with optional Kitty graphics for LovyanGFX displays."
 url: "https://github.com/kekyo/boxrig"
 dependencies:
